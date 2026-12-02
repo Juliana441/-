@@ -1,0 +1,15 @@
+== USER ==
+student     4521  0.0  0.0   7884  3904 pts/0    R+   10:15   0:00 ps aux
+student     4522  0.0  0.0   4848  1024 pts/0    S+   10:15   0:00 head
+student     4523  0.0  0.0   4848  1024 pts/0    S+   10:15   0:00 tail
+
+== bash ==
+student     4001  0.0  0.1  21412  5120 pts/0    Ss   10:00   0:00 -bash
+student     4510  0.0  0.0   5120  1024 pts/0    S+   10:15   0:00 grep bash
+
+== python ==
+student     4100  0.1  0.5  45120 20480 pts/0    S+   10:10   0:01 python3 script.py
+
+== no root ==
+student     4001  0.0  0.1  21412  5120 pts/0    Ss   10:00   0:00 -bash
+student     4100  0.1  0.5  45120 20480 pts/0    S+   10:10   0:01 python3 script.py
