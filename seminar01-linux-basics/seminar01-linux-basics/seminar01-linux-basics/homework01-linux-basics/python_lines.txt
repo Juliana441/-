@@ -1,0 +1,1 @@
+student     4100  0.1  0.5  45120 20480 pts/0    S+   10:10   0:01 python3 script.py
