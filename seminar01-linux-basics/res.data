@@ -1,0 +1,14 @@
+Количество строк в processes.txt: 125
+
+Первые 5 строк:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1 167436 11820 ?        Ss   10:00   0:02 /sbin/init
+root           2  0.0  0.0      0     0 ?        S    10:00   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   10:00   0:00 [rcu_gp]
+root           4  0.0  0.0      0     0 ?        I<   10:00   0:00 [rcu_par_gp]
+
+Последние 5 строк:
+student     4521  0.0  0.0   7884  3904 pts/0    R+   10:15   0:00 ps aux
+student     4522  0.0  0.0   4848  1024 pts/0    S+   10:15   0:00 head
+student     4523  0.0  0.0   4848  1024 pts/0    S+   10:15   0:00 tail
+student     4524  0.0  0.0   3460   876 pts/0    R+   10:15   0:00 wc -l
