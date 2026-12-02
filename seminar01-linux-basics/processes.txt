@@ -1,0 +1,9 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1 167436 11820 ?        Ss   10:00   0:02 /sbin/init
+root           2  0.0  0.0      0     0 ?        S    10:00   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   10:00   0:00 [rcu_gp]
+root           4  0.0  0.0      0     0 ?        I<   10:00   0:00 [rcu_par_gp]
+root           6  0.0  0.0      0     0 ?        I<   10:00   0:00 [kworker/0:0H]
+student     4001  0.0  0.1  21412  5120 pts/0    Ss   10:00   0:00 -bash
+student     4100  0.1  0.5  45120 20480 pts/0    S+   10:10   0:01 python3 script.py
+student     4521  0.0  0.0   7884  3904 pts/0    R+   10:15   0:00 ps aux
