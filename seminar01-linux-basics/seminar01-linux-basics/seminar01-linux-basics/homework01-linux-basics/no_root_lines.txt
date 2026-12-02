@@ -1,0 +1,4 @@
+student     4001  0.0  0.1  21412  5120 pts/0    Ss   10:00   0:00 -bash
+student     4100  0.1  0.5  45120 20480 pts/0    S+   10:10   0:01 python3 script.py
+student     4550  0.0  0.0   7884  3904 pts/0    R+   10:20   0:00 ps aux
+student     4560  0.0  0.0   5120  1024 pts/0    S+   10:20   0:00 grep bash
