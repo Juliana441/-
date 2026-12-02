@@ -1,0 +1,20 @@
+    1  mkdir -p task1/{data/{processed,raw},logs,results/{plots,tables},scripts,temp}
+    2  touch task1/scripts/analyze.sh
+    3  tree task1
+    4  cd task1/data
+    5  ps aux > processes.txt
+    6  wc -l processes.txt
+    7  head -n 5 processes.txt
+    8  tail -n 5 processes.txt
+    9  cd ~/task1
+   10  wc -l data/processes.txt > res.data
+   11  head -n 5 data/processes.txt >> res.data
+   12  tail -n 5 data/processes.txt >> res.data
+   13  df -h > space.txt
+   14  du -sh ~ >> space.txt
+   15  pwd >> space.txt
+   16  find ~ -name "processes.txt" >> space.txt
+   17  cp -r task1 task1_copy
+   18  rm -rf task1_copy/data task1_copy/logs
+   19  mv task1_copy task1_copy_empty
+   20  history > commands.txt
