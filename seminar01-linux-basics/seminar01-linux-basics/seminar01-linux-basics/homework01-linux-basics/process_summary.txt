@@ -1,0 +1,16 @@
+Количество строк: 142
+
+Первые 7 строк:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1 167436 11820 ?        Ss   10:00   0:02 /sbin/init
+root           2  0.0  0.0      0     0 ?        S    10:00   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   10:00   0:00 [rcu_gp]
+root           4  0.0  0.0      0     0 ?        I<   10:00   0:00 [rcu_par_gp]
+root           6  0.0  0.0      0     0 ?        I<   10:00   0:00 [kworker/0:0H]
+root           9  0.0  0.0      0     0 ?        I<   10:00   0:00 [mm_percpu_wq]
+
+Последние 7 строк:
+student     4550  0.0  0.0   7884  3904 pts/0    R+   10:20   0:00 ps aux
+student     4551  0.0  0.0   4848  1024 pts/0    S+   10:20   0:00 head
+student     4552  0.0  0.0   4848  1024 pts/0    S+   10:20   0:00 tail
+student     4553  0.0  0.0   3460   876 pts/0    R+   10:20   0:00 wc -l
