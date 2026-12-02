@@ -1,0 +1,20 @@
+    1  mkdir -p homework01/{data,reports,backup,notes}
+    2  touch homework01/notes/README.txt
+    3  tree homework01
+    4  ps aux > homework01/data/processes.txt
+    5  wc -l homework01/data/processes.txt
+    6  head -n 7 homework01/data/processes.txt
+    7  tail -n 7 homework01/data/processes.txt
+    8  df -h > homework01/reports/disk.txt
+    9  du -sh ~ >> homework01/reports/disk.txt
+   10  pwd >> homework01/reports/disk.txt
+   11  find ~ -name "processes.txt" > homework01/reports/found.txt
+   12  cp -r homework01 homework01_copy
+   13  rm -rf homework01_copy/backup
+   14  mv homework01_copy homework01_check
+   15  grep "$USER" homework01/data/processes.txt > homework01/reports/user_lines.txt
+   16  grep "bash" homework01/data/processes.txt > homework01/reports/bash_lines.txt
+   17  grep "python" homework01/data/processes.txt > homework01/reports/python_lines.txt
+   18  grep -v "root" homework01/data/processes.txt > homework01/reports/no_root_lines.txt
+   19  grep -c "$USER" homework01/data/processes.txt > homework01/reports/user_count.txt
+   20  history > homework01/commands.txt
